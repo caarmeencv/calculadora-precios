@@ -27,17 +27,19 @@ function aplicarDescuento(precio, porcentaje) {
  * Calcula el importe del IVA de una base imponible.
  * @param {number} base - Importe sin impuestos, en euros.
  * @param {number} [tipo=21] - Tipo de IVA en porcentaje (21 general, 10 reducido, 4 superreducido).
- * @returns {number} Importe del IVA, en euros.
+ * @returns {number} Importe del IVA, en euros, redondeado a dos decimales.
  * @throws {RangeError} Si la base o el tipo son negativos.
  * @example
  * calcularIVA(100);     // 21
  * calcularIVA(100, 10); // 10
+ * calcularIVA(19.99);   // 4.2
  */
 function calcularIVA(base, tipo = 21) {
   if (base < 0 || tipo < 0) {
     throw new RangeError('La base y el tipo de IVA no pueden ser negativos');
   }
-  return (base * tipo) / 100;
+  const iva = (base * tipo) / 100;
+  return Math.round(iva * 100) / 100;
 }
 
 /**
