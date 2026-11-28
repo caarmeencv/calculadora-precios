@@ -5,7 +5,7 @@
   "main": "src/precios.js",
   "scripts": {
     "start": "node index.js",
-    "docs": "jsdoc src -d docs/api"
+    "docs": "jsdoc src -R README.md -d docs/api"
   },
   "keywords": ["precios", "descuentos", "iva"],
   "author": "Carmen",
