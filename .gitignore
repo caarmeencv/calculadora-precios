@@ -1,0 +1,19 @@
+# Dependencias: se reinstalan con "npm install", nunca se versionan
+node_modules/
+
+# Variables de entorno y secretos (contraseñas, claves, tokens)
+.env
+.env.*
+!.env.example
+
+# Registros
+logs/
+*.log
+npm-debug.log*
+
+# Ficheros del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Configuración local del editor
+.vscode/
