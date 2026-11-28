@@ -40,4 +40,21 @@ function calcularIVA(base, tipo = 21) {
   return (base * tipo) / 100;
 }
 
-module.exports = { aplicarDescuento, calcularIVA };
+/**
+ * Calcula el precio final de un producto: aplica el descuento y suma el IVA.
+ * @param {number} base - Precio sin impuestos, en euros.
+ * @param {number} [descuento=0] - Descuento en porcentaje, entre 0 y 100.
+ * @param {number} [tipo=21] - Tipo de IVA en porcentaje.
+ * @returns {number} Precio final con IVA, redondeado a dos decimales.
+ * @throws {RangeError} Si algún dato está fuera de rango.
+ * @example
+ * precioFinal(100);     // 121
+ * precioFinal(100, 10); // 108.9
+ */
+function precioFinal(base, descuento = 0, tipo = 21) {
+  const conDescuento = aplicarDescuento(base, descuento);
+  const total = conDescuento + calcularIVA(conDescuento, tipo);
+  return Math.round(total * 100) / 100;
+}
+
+module.exports = { aplicarDescuento, calcularIVA, precioFinal };
