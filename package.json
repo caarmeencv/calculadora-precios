@@ -16,6 +16,6 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "jsdoc": "^4.0.4"
+    "jsdoc": "^4.0.5"
   }
 }
