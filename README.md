@@ -1,8 +1,7 @@
 # Calculadora de precios
 
 Pequeña librería en JavaScript (Node.js) para calcular precios de productos:
-aplicar descuentos y, en próximas versiones, calcular el IVA y el precio final.
-
+aplicar descuentos y, en próximas versiones, calcular el IVA y el precio final. Todos los importes se expresan en euros.
 Proyecto realizado para la Práctica 2 del módulo MP0614 Despliegue de Aplicaciones Web
 (2.º DAW, IES San Clemente).
 
